@@ -1,0 +1,28 @@
+```
+	WikiEntityWiki
+	WikiEntityText
+	WikiEntityTextBold
+	WikiEntityTextItalic
+	WikiEntityTextBoldItalic
+	WikiEntityHeading2
+	WikiEntityHeading3
+	WikiEntityHeading4
+	WikiEntityHeading5
+	WikiEntityLinkExternal
+	WikiEntityLinkInternal
+	WikiEntityLinkInternalName
+	WikiEntityLinkInternalProp
+	WikiEntityTemplate
+	WikiEntityTemplateName
+	WikiEntityTemplateProp
+	WikiEntityTag
+	WikiEntityTagBeg
+	WikiEntityTagProp
+	WikiEntityTagEnd
+	WikiEntityListBulleted
+	WikiEntityListNumbered
+	WikiEntitySignature
+	WikiEntitySignatureTimestamp
+	WikiEntityIndent
+	WikiEntityHR
+```
